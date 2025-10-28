@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/paradise-nursery/static/css/main.e6c13ad2.css",
+    "main.js": "/paradise-nursery/static/js/main.31d2944e.js",
+    "static/js/453.4748d9da.chunk.js": "/paradise-nursery/static/js/453.4748d9da.chunk.js",
+    "index.html": "/paradise-nursery/index.html",
+    "main.e6c13ad2.css.map": "/paradise-nursery/static/css/main.e6c13ad2.css.map",
+    "main.31d2944e.js.map": "/paradise-nursery/static/js/main.31d2944e.js.map",
+    "453.4748d9da.chunk.js.map": "/paradise-nursery/static/js/453.4748d9da.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.31d2944e.js"
+  ]
+}
